@@ -344,11 +344,11 @@ El paquete y su firma se comprueban antes de confiar en ellos. El actualizador e
 
 ### Sitios oficiales
 
-- Repositorio oficial: [OCOTE en GitHub](https://github.com/LAngelVp/OcoteApp).
-- Entregas publicadas: [Releases de OCOTE](https://github.com/LAngelVp/OcoteApp/releases).
-- Referencia de esta version: [v1.1.0](https://github.com/LAngelVp/OcoteApp/releases/tag/v1.1.0).
+- Repositorio de distribucion para clientes: [OCOTE Releases en GitHub](https://github.com/LAngelVp/OcoteApp-Releases).
+- Entregas publicadas: [Releases de OCOTE](https://github.com/LAngelVp/OcoteApp-Releases/releases).
+- Referencia de esta version: [v1.1.0](https://github.com/LAngelVp/OcoteApp-Releases/releases/tag/v1.1.0).
 
-GitHub es el sitio donde el proveedor publica el proyecto y puede distribuir sus entregas. Para instalar no necesitas descargar el codigo ni conocer su estructura.
+Este repositorio es el canal de distribucion para clientes: contiene la guia de usuario y las publicaciones de cada version. No necesitas acceder al repositorio de desarrollo ni descargar su codigo para instalar OCOTE.
 
 ### Descargar v1.1.0, paso a paso
 
@@ -359,9 +359,9 @@ GitHub es el sitio donde el proveedor publica el proyecto y puede distribuir sus
 5. Guarda los cuatro juntos en una sola carpeta, por ejemplo `Descargas\v1.1.0`. Comprueba que Windows no haya agregado `(1)` a ningun nombre por una descarga repetida.
 6. Antes de ejecutar, confirma con el proveedor por un medio ya conocido que la clave publica recibida es la autorizada. Recibir cuatro archivos de un remitente desconocido no los vuelve confiables.
 
-**Situacion observada al redactar esta guia:** los enlaces del proyecto y la etiqueta `v1.1.0` respondieron, pero no se encontraron publicados los cuatro archivos de instalacion. La referencia de la etiqueta solo mostro descargas de codigo fuente. La lista general de Releases no mostro una entrega instalable. Esto puede cambiar cuando el proveedor publique los archivos.
+**Antes de instalar:** una etiqueta de version o una Release no sustituye los archivos de instalacion. Comprueba que esten adjuntos los cuatro archivos indicados abajo. Si no aparecen, pide al proveedor la carpeta de entrega completa; la publicacion de la guia no significa que los instaladores ya esten disponibles.
 
-**No descargues Source code (zip) para instalar.** Esa opcion es una copia del codigo del proyecto y no reemplaza el paquete de cliente firmado. Si recibes directamente una carpeta `v1.1.0` del proveedor con los cuatro archivos correctos, puedes usarla sin pasar por la descarga de GitHub.
+**No descargues Source code (zip) ni Source code (tar.gz) para instalar.** Son copias automaticas del contenido de este repositorio de distribucion, no el paquete de OCOTE firmado. Si recibes directamente una carpeta `v1.1.0` del proveedor con los cuatro archivos correctos, puedes usarla sin pasar por la descarga de GitHub.
 
 ### Los cuatro archivos obligatorios
 
@@ -646,7 +646,7 @@ Los comandos anteriores dependen del lanzador externo preparado por el proveedor
 | --- | --- | --- |
 | Python 3.12 no detectado | No esta instalado, se instalo otra version o Windows aun no actualiza la forma de encontrarlo. | Confirma Python 3.12 con el responsable. Si no marcaste Add python.exe to PATH, pide reparar la instalacion oficial. Cierra la ventana de comandos, vuelve a abrirla desde la carpeta y reintenta solo si la instalacion de OCOTE aun no comenzo. |
 | Firma invalida o archivo que no coincide | Falta un archivo, se mezclaron versiones, un nombre cambio o el contenido fue alterado. | Detente. Solicita de nuevo los cuatro archivos de la misma entrega y confirma la clave publica por un canal conocido. No omitas la firma ni cambies la clave para hacerla pasar. |
-| Solo aparecen Source code ZIP o TAR.GZ en GitHub | La etiqueta existe, pero no se publico el paquete instalable completo. | Pide al proveedor la carpeta v1.1.0 con sus cuatro archivos. El codigo fuente no sustituye esa entrega. |
+| Solo aparecen Source code ZIP o TAR.GZ en GitHub | La publicacion aun no tiene adjuntos los cuatro archivos de instalacion. | Pide al proveedor la carpeta v1.1.0 completa. Las copias automaticas del repositorio de distribucion no sirven para instalar OCOTE. |
 | No aparece Local o dice PostgreSQL portable no incluido | El paquete no contiene el runtime portable completo. | Solicita el paquete correcto. No instales otro PostgreSQL ni selecciones una base existente por intuicion. |
 | Puerto 5432 ocupado | Otro programa o PostgreSQL ya utiliza ese numero. | Pide al responsable otro puerto libre y escribe ese mismo valor en el asistente. No detengas un servidor desconocido ni uses sus datos. |
 | La carpeta de datos ya tiene informacion | No es una carpeta nueva o hubo un intento anterior. | No borres su contenido. Si se trata de una instalacion nueva, el proveedor debe indicar una carpeta privada nueva; si hubo un fallo, debe revisar el intento antes de repetir. |
@@ -670,7 +670,7 @@ Comunica la version **v1.1.0**, que estabas intentando hacer, la hora aproximada
 
 Puedes adjuntar una captura donde se vea el problema, ocultando contrasenas, codigos temporales, datos personales y documentos privados. No envies bases completas, respaldos ni llaves por mensajeria sin un canal aprobado.
 
-La seccion de incidencias del proyecto puede servir para comentarios generales, pero no es un canal privado ni una garantia de atencion: [Incidencias de OCOTE](https://github.com/LAngelVp/OcoteApp/issues). No publiques alli informacion de la empresa ni credenciales.
+La seccion de incidencias del repositorio de distribucion puede servir para comentarios generales si esta habilitada, pero no es un canal privado ni una garantia de atencion: [Incidencias de OCOTE](https://github.com/LAngelVp/OcoteApp-Releases/issues). Si no esta disponible, utiliza el contacto de soporte indicado abajo. No publiques informacion de la empresa ni credenciales.
 
 ### Contacto de soporte para completar antes de entregar
 
@@ -692,6 +692,6 @@ Direccion oficial para entrar a OCOTE:
 
 Esta guia se redacto consultando el README del proyecto, los cinco documentos principales de especificacion, arquitectura, estado, entorno y entrega, y el README del backend. Los nombres de pantallas se contrastaron con las rutas y menus de la aplicacion. No se instalaron programas, no se iniciaron servicios y no se consultaron ni cambiaron datos de una empresa para redactarla.
 
-Se comprobaron los enlaces publicos del repositorio y la referencia v1.1.0 el 27 de noviembre de 2026; no se acreditaron los cuatro archivos como descargas publicadas. El acceso a Python fue bloqueado por la red, no se declaro como enlace roto ni se intento sortear la restriccion. La direccion local de OCOTE solo funcionara cuando una instalacion este iniciada; no se abrio durante esta revision.
+Los enlaces de distribucion, version y soporte de esta guia apuntan unicamente al repositorio publico de OCOTE Releases. La existencia de una publicacion no certifica que sus cuatro archivos de instalacion esten adjuntos ni que hayan sido homologados en tu equipo. El acceso a Python fue bloqueado por la red durante la revision inicial, no se declaro como enlace roto ni se intento sortear la restriccion. La direccion local de OCOTE solo funcionara cuando una instalacion este iniciada; no se abrio durante esta revision.
 
 No se inspecciono ni ejecuto el lanzador externo `ocote-cliente.cmd`. Por ello, sus comandos, la creacion automatica del certificado en `C:\OCOTE\tls\` y los pasos automaticos de extraccion deben ser confirmados por el proveedor de esa entrega. Tampoco se certifican aqui el funcionamiento real de conectores, antivirus, tareas programadas o recuperacion en otro equipo. Estos limites evitan confundir una guia de uso con la aceptacion tecnica y operativa de la instalacion.
